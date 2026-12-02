@@ -88,12 +88,12 @@
     "start_date": "2026-10-22",
     "due_date": "2026-12-07",
     "priority": "Media",
-    "progress": 60,
+    "progress": 80,
     "observations": "Neftalí Riascos Alegría, alias \"Marcos Pacífico\" Cabecilla Militar y Cabecilla Principal del Frente José María Becerra.\nResultado operacional del a abatimiento 22/10/26\n\nDos fuentes humanas, Dipol 60%, Ejercol 40%, valor total de la carpeta 1.500.000.000\n\nDGAR7189",
-    "stage": "consolidada",
+    "stage": "por_pagar",
     "status": "active",
     "created_at": "2026-10-21T21:09:04.590Z",
-    "updated_at": "2026-11-19T00:00:44.323Z"
+    "updated_at": "2026-12-02T01:37:30.611Z"
   },
   {
     "id": 15,

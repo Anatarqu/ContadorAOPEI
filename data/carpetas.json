@@ -136,12 +136,12 @@
     "start_date": "2026-11-11",
     "due_date": "2026-12-11",
     "priority": "Media",
-    "progress": 10,
+    "progress": 100,
     "observations": "Alias Camilo o Boca Linda, principal explosivista del Bloque Jorge Suárez Briceño, GAOR - Facción alias Calarca.\n\nDGAR010418\n\nPAGO DE INFORMACIÓN CON RESULTADO",
     "stage": "consolidada",
-    "status": "active",
+    "status": "completed",
     "created_at": "2026-11-11T00:19:27.467Z",
-    "updated_at": "2026-12-10T14:39:32.199Z"
+    "updated_at": "2026-12-10T14:39:34.909Z"
   },
   {
     "id": 20,

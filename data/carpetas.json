@@ -238,5 +238,21 @@
     "status": "active",
     "created_at": "2026-12-10T14:45:48.305Z",
     "updated_at": "2026-12-10T14:45:48.305Z"
+  },
+  {
+    "id": 26,
+    "name": "OP. DIAMANTE",
+    "responsible": "C2 - MY. HERNANDO LOZADA",
+    "level": "III - VI NIVEL",
+    "value": "1900000000",
+    "start_date": "2026-12-10",
+    "due_date": "2026-12-31",
+    "priority": "Baja",
+    "progress": 10,
+    "observations": "Florentino Boyocue Tenorio, alias Amazonas, Gordo Melo y Messi.\n5 integrantes \nFH DGAR9994",
+    "stage": "radicada",
+    "status": "active",
+    "created_at": "2026-12-10T14:52:15.846Z",
+    "updated_at": "2026-12-10T14:52:15.846Z"
   }
 ]

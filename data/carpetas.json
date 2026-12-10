@@ -222,5 +222,21 @@
     "status": "active",
     "created_at": "2026-12-05T13:30:46.003Z",
     "updated_at": "2026-12-05T13:30:46.003Z"
+  },
+  {
+    "id": 25,
+    "name": "OPERACIÓN NÉMESIS",
+    "responsible": "C5 - MY. ARIAS",
+    "level": "IV - VI Nivel",
+    "value": "658.000.000",
+    "start_date": "2026-12-10",
+    "due_date": "2026-12-31",
+    "priority": "Baja",
+    "progress": 10,
+    "observations": "Johan Oviedo alias Eduar Flaco o Pecho de Tabla.\n6 integrantes\n4 armas tipo fusil\n\nFH DGAR8556",
+    "stage": "radicada",
+    "status": "active",
+    "created_at": "2026-12-10T14:45:48.305Z",
+    "updated_at": "2026-12-10T14:45:48.305Z"
   }
 ]
